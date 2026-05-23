@@ -1,16 +1,73 @@
-## Hi there 👋
+# 👋 Salut, je suis Christon ANDRETSEHENO
 
-<!--
-**ANDRETSEHENO/ANDRETSEHENO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Étudiant en informatique  
+🌍 Madagascar  
+🚀 Futur Développeur Full Stack & passionné par le développement logiciel
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍🎓 À propos de moi
+
+Je suis actuellement **étudiant** en informatique et passionné par le développement web et logiciel.
+
+J’ai réalisé plusieurs projets personnels et académiques qui m’ont permis de renforcer mes compétences en programmation, bases de données et architecture logicielle.
+
+Mon objectif est de devenir **Développeur Full Stack**, puis de m’orienter vers l’**Intelligence Artificielle (IA)** 🤖.
+
+---
+
+## 🛠️ Compétences techniques
+
+### 💻 Langages de programmation
+- PHP
+- JavaScript
+- Python
+- Java
+- C
+
+---
+
+### ⚙️ Frameworks & Technologies
+
+#### PHP
+- Laravel
+- CodeIgniter
+
+#### Java
+- Java Swing (interfaces graphiques desktop)
+- Spring Boot
+
+#### JavaScript (Frontend & Fullstack)
+- React.js
+- Next.js
+- Bootstrap
+
+---
+
+### 🗄️ Bases de données
+- MySQL
+- MariaDB
+- PostgreSQL
+- SQL Server
+- SQLite
+- MongoDB
+
+---
+
+## 🚀 Objectifs
+
+- Développer des projets réels et professionnels
+- M’initier et me spécialiser en **Intelligence Artificielle (IA)** 🤖
+- Construire des applications performantes et évolutives
+
+---
+
+## 📬 Contact
+
+- Email : **andretsehenoc@gmail.com**
+
+---
+
+## 📌 Vision
+
+Je suis motivé à apprendre en continu, construire des projets concrets et évoluer dans les technologies modernes du développement logiciel et de l’intelligence artificielle.
